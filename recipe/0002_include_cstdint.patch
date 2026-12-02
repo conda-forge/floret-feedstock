@@ -1,0 +1,24 @@
+diff --git a/src/args.h b/src/args.h
+index 0098965..5c78fb8 100644
+--- a/src/args.h
++++ b/src/args.h
+@@ -8,6 +8,7 @@
+ 
+ #pragma once
+ 
++#include <cstdint>
+ #include <istream>
+ #include <ostream>
+ #include <string>
+diff --git a/src/utils.h b/src/utils.h
+index 9b004eb..f9039f2 100644
+--- a/src/utils.h
++++ b/src/utils.h
+@@ -10,6 +10,7 @@
+ 
+ #include "real.h"
+ 
++#include <cstdint>
+ #include <algorithm>
+ #include <chrono>
+ #include <fstream>
